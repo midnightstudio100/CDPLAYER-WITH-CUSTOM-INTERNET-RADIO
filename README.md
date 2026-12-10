@@ -1,4 +1,4 @@
-# CDPLAYER-WITH cassette mode, CD mode and with custom Radio feature put your own link in the radio
+# CDPLAYER-WITH cassette mode, CD mode and with custom Radio feature: put your own link in the radio
 the custom internet equipped CD PLAYER IMPLEMENTED! 
 THE RADIO STREAMING IS NOT INCLUDED (you have to add your own radio station or youtube link you want to listen to)  
 
